@@ -1,6 +1,7 @@
 <?php
 /**
  * ปฏิทินจันทรคติล้านนา
+ * ผู้ดูแลและเผยแพร่ฉบับ Git นี้: saam3rd (@saam3rd)
  * ตัวอย่างฉบับ Git: https://www.lannaway.com/calendar/
  * ฉบับต้นแบบเต็มของผู้พัฒนา: https://www.lannaway.com/gongmu/lanna_calendar.php
  * แหล่งอ้างอิงระบุไว้ท้ายหน้าปฏิทิน
